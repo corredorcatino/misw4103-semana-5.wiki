@@ -12,7 +12,7 @@ Escenarios de prueba
 |<h5>Inicio de sesión exitoso</h5>| [@?](https://github.com/?) | ? | ? |
 |<h5>Inicio de sesión fallido</h5>| [@?](https://github.com/?) | ? | ? |
 |<h5>Validación cambio de nombre</h5>| [@?](https://github.com/?) | ? | ? |
-|  | [@?](https://github.com/?) | ? | ? |
+|<h5>Realizar invitación a participar</h5>| [@?](https://github.com/?) | ? | ? |
 |  | [@?](https://github.com/?) | ? | ? |
 |  | [@?](https://github.com/?) | ? | ? |
 |  | [@?](https://github.com/?) | ? | ? |
