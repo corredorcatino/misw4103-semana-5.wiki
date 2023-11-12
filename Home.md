@@ -9,8 +9,8 @@ Escenarios de prueba
 | <h5>Listado de tags #1</h5> | [@MaAvilaT](https://github.com/MaAvilaT) | Tags | Se ingresa por el login a dashboard, se ingresa a tags, se verifica que existan al menos 2 tags cuyas características son conocidas. |
 | <h5>Eliminacion de tags #1</h5> | [@MaAvilaT](https://github.com/MaAvilaT) | Tags | Se ingresa por el login a dashboard, se ingresa a tags, se navega a cada uno de los tags creados en el test y se procede a borrarlos, se comprueba que ya no existan |
 | ayuda gente, pueden colocar el meet? se me fue la luz y no tengo acceso al otro pc | [@?](https://github.com/?) | ? | ? |
-|  | [@?](https://github.com/?) | ? | ? |
-|  | [@?](https://github.com/?) | ? | ? |
+|<h5>Inicio de sesión exitoso</h5>| [@?](https://github.com/?) | ? | ? |
+|<h5>Inicio de sesión fallido</h5>| [@?](https://github.com/?) | ? | ? |
 |  | [@?](https://github.com/?) | ? | ? |
 |  | [@?](https://github.com/?) | ? | ? |
 |  | [@?](https://github.com/?) | ? | ? |
