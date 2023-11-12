@@ -18,8 +18,8 @@ Escenarios de prueba
 |  | [@?](https://github.com/?) | ? | ? |
 |  | [@?](https://github.com/?) | ? | ? |
 |  | [@?](https://github.com/?) | ? | ? |
-|  | [Giancarlo Corredor](https://github.com/corredorcatino) | Pages | ? |
-|  | [Giancarlo Corredor](https://github.com/corredorcatino) | Pages | ? |
-|  | [Giancarlo Corredor](https://github.com/corredorcatino) | Pages | ? |
-|  | [Giancarlo Corredor](https://github.com/corredorcatino) | Pages | ? |
-|  | [Giancarlo Corredor](https://github.com/corredorcatino) | Pages | ? |
+| Crear Page | [Giancarlo Corredor](https://github.com/corredorcatino) | Pages | Creación de una page con título y contenido habilitando su publicación. |
+| Editar Page | [Giancarlo Corredor](https://github.com/corredorcatino) | Pages | Edición del contenido de una page. |
+| Editar Page | [Giancarlo Corredor](https://github.com/corredorcatino) | Pages | Edición de la url de una page publicada. |
+| Listar Pages  | [Giancarlo Corredor](https://github.com/corredorcatino) | Pages | Listado de páginas creadas en el sitio. |
+| Eliminar Page | [Giancarlo Corredor](https://github.com/corredorcatino) | Pages | Eliminación de una Page cuando ya no se requiera. |
