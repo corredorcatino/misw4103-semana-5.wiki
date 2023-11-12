@@ -3,11 +3,11 @@ Escenarios de prueba
 
 | Escenario | Autor | Área Funcional | Descripción |
 |-----------|-------|----------------|----------------|
-| <h5>Creacion de tags #1</h5> | [@MaAvilaT](https://github.com/MaAvilaT) | Tags | Se ingresa por el login a dashboard, se ingresa a tags, se crea un nuevo tag y se regresa a tags verificando que el nuevo tag esté creado. |
-| <h5>Creacion de tags #2</h5> | [@MaAvilaT](https://github.com/MaAvilaT) | Tags |  |
-| <h5>Edicion de tags #1</h5> | [@MaAvilaT](https://github.com/MaAvilaT) | Tags |  |
-| <h5>Listado de tags #1</h5> | [@MaAvilaT](https://github.com/MaAvilaT) | Tags |  |
-| <h5>Eliminacion de tags #1</h5> | [@MaAvilaT](https://github.com/MaAvilaT) | Tags | Se ingresa  |
+| <h5>Creacion de tags #1</h5> | [@MaAvilaT](https://github.com/MaAvilaT) | Tags | Se ingresa por el login a dashboard, se ingresa a tags, se crea un nuevo tag y se regresa a tags verificando que el título y descripción del nuevo tag estén creados. |
+| <h5>Creacion de tags #2</h5> | [@MaAvilaT](https://github.com/MaAvilaT) | Tags | Se ingresa por el login a dashboard, se ingresa a tags, se va a `internal tags`, se hace click en `create new tag`, se crea un nuevo tag y se guarda, se navega a dashboard y después a tags, finalmente se verifica que el título y descripción del nuevo tag estén creados. |
+| <h5>Edicion de tags #1</h5> | [@MaAvilaT](https://github.com/MaAvilaT) | Tags | Se ingresa por el login a dashboard, se ingresa a tags, se toma un tag ya creado y se navega a edición, se edita la descripción y se guardan los cambios, se navega a dashboard, se ingresa a tags y se   verifica que la descripción del tag estén esté modificada. |
+| <h5>Listado de tags #1</h5> | [@MaAvilaT](https://github.com/MaAvilaT) | Tags | Se ingresa por el login a dashboard, se ingresa a tags, se verifica que existan al menos 2 tags cuyas características son conocidas. |
+| <h5>Eliminacion de tags #1</h5> | [@MaAvilaT](https://github.com/MaAvilaT) | Tags | Se ingresa por el login a dashboard, se ingresa a tags, se navega a cada uno de los tags creados en el test y se procede a borrarlos, se comprueba que ya no existan |
 | ayuda gente, pueden colocar el meet? se me fue la luz y no tengo acceso al otro pc | [@?](https://github.com/?) | ? | ? |
 |  | [@?](https://github.com/?) | ? | ? |
 |  | [@?](https://github.com/?) | ? | ? |
