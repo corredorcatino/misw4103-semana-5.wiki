@@ -11,7 +11,7 @@ Escenarios de prueba
 | ayuda gente, pueden colocar el meet? se me fue la luz y no tengo acceso al otro pc | [@?](https://github.com/?) | ? | ? |
 |<h5>Inicio de sesión exitoso</h5>| [@?](https://github.com/?) | ? | ? |
 |<h5>Inicio de sesión fallido</h5>| [@?](https://github.com/?) | ? | ? |
-|  | [@?](https://github.com/?) | ? | ? |
+|<h5>Validación cambio de nombre</h5>| [@?](https://github.com/?) | ? | ? |
 |  | [@?](https://github.com/?) | ? | ? |
 |  | [@?](https://github.com/?) | ? | ? |
 |  | [@?](https://github.com/?) | ? | ? |
