@@ -7,7 +7,7 @@ Escenarios de prueba
 | <h5>Creacion de tags #2</h5> | [@MaAvilaT](https://github.com/MaAvilaT) | Tags |  |
 | <h5>Edicion de tags #1</h5> | [@MaAvilaT](https://github.com/MaAvilaT) | Tags |  |
 | <h5>Listado de tags #1</h5> | [@MaAvilaT](https://github.com/MaAvilaT) | Tags |  |
-| <h5>Edicion de tags #1</h5> | [@MaAvilaT](https://github.com/MaAvilaT) | Tags |  |
+| <h5>Eliminacion de tags #1</h5> | [@MaAvilaT](https://github.com/MaAvilaT) | Tags | Se ingresa  |
 |  | [@?](https://github.com/?) | ? | ? |
 |  | [@?](https://github.com/?) | ? | ? |
 |  | [@?](https://github.com/?) | ? | ? |
