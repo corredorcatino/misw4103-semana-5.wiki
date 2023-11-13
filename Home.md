@@ -18,6 +18,11 @@ Escenarios de prueba
 |  | [@?](https://github.com/?) | ? | ? |
 |  | [@?](https://github.com/?) | ? | ? |
 |  | [@?](https://github.com/?) | ? | ? |
+| Crear Post | [Albéniz Martínez](https://github.com/amartinezre05) | Post | Creación de un post con título y contenido y publicación de forma inmediata. |
+| Eliminar Post | [Albéniz Martínez](https://github.com/amartinezre05) | Post | Eliminación de un post cuando ya no se requiera. |
+| Crear Post en draft | [Albéniz Martínez](https://github.com/amartinezre05) | Post | Creación de un post con título y contenido en estado draft. |
+| Editar título Post | [Albéniz Martínez](https://github.com/amartinezre05) | Post | Edición de título de un post y publicación inmediata |
+| Editar url Post | [Albéniz Martínez](https://github.com/amartinezre05) | Post | Edición de url de un post y publicación inmediata |
 | Crear Page | [Giancarlo Corredor](https://github.com/corredorcatino) | Pages | Creación de una page con título y contenido habilitando su publicación. |
 | Editar Page | [Giancarlo Corredor](https://github.com/corredorcatino) | Pages | Edición del contenido de una page. |
 | Editar Page | [Giancarlo Corredor](https://github.com/corredorcatino) | Pages | Edición de la url de una page publicada. |
