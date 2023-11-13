@@ -13,11 +13,6 @@ Escenarios de prueba
 |<h5>Inicio de sesión fallido</h5>| [@?](https://github.com/?) | ? | ? |
 |<h5>Validación cambio de nombre</h5>| [@?](https://github.com/?) | ? | ? |
 |<h5>Realizar invitación a participar</h5>| [@?](https://github.com/?) | ? | ? |
-|  | [@?](https://github.com/?) | ? | ? |
-|  | [@?](https://github.com/?) | ? | ? |
-|  | [@?](https://github.com/?) | ? | ? |
-|  | [@?](https://github.com/?) | ? | ? |
-|  | [@?](https://github.com/?) | ? | ? |
 | Crear Post | [Albéniz Martínez](https://github.com/amartinezre05) | Post | Creación de un post con título y contenido y publicación de forma inmediata. |
 | Eliminar Post | [Albéniz Martínez](https://github.com/amartinezre05) | Post | Eliminación de un post cuando ya no se requiera. |
 | Crear Post en draft | [Albéniz Martínez](https://github.com/amartinezre05) | Post | Creación de un post con título y contenido en estado draft. |
