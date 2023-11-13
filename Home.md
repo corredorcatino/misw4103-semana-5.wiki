@@ -1,12 +1,12 @@
-Escenarios de prueba
 
-Funcionalidades trabajadas:
+## Funcionalidades trabajadas:
 * Login
 * Pages
 * Settings
 * Tags
 * Posts
 
+## Escenarios de prueba
 | Escenario | Autor | Área Funcional | Descripción |
 |-----------|-------|----------------|----------------|
 | <h5>Creacion de tags #1</h5> | [@MaAvilaT](https://github.com/MaAvilaT) | Tags | Se ingresa por el login a dashboard, se ingresa a tags, se crea un nuevo tag y se regresa a tags verificando que el título y descripción del nuevo tag estén creados. |
@@ -30,7 +30,7 @@ Funcionalidades trabajadas:
 | Listar Pages  | [Giancarlo Corredor](https://github.com/corredorcatino) | Pages | Listado de páginas creadas en el sitio. |
 | Eliminar Page | [Giancarlo Corredor](https://github.com/corredorcatino) | Pages | Eliminación de una Page cuando ya no se requiera. |
 
-Pros y Contras
+## Pros y Contras
 | Cypress Pro | Cypress Contra | Kraken Pro | Kraken Contra |
 |-----------|-------|----------------|----------------|
 | Documentacion extensa |  | Pruebas con dispositivos mobiles | Falta de documentacion |
