@@ -1,5 +1,11 @@
 Escenarios de prueba
 
+Funcionalidades trabajadas:
+* Login
+* Pages
+* Settings
+* Tags
+* Posts
 
 | Escenario | Autor | Área Funcional | Descripción |
 |-----------|-------|----------------|----------------|
