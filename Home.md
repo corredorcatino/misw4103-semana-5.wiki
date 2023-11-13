@@ -33,6 +33,6 @@ Funcionalidades trabajadas:
 Pros y Contras
 | Cypress Pro | Cypress Contra | Kraken Pro | Kraken Contra |
 |-----------|-------|----------------|----------------|
-| Documentacion extensa |  | | Pruebas con dispositivos mobiles | Falta de documentacion |
-| Facil de aprender |  | | Pruebas con ejecucion en paralelo | Alta curva de aprendizaje |
-| Facil de debuguear |  | | Uso de BDD | Herramienta de nicho |
+| Documentacion extensa |  | Pruebas con dispositivos mobiles | Falta de documentacion |
+| Facil de aprender |  | Pruebas con ejecucion en paralelo | Alta curva de aprendizaje |
+| Facil de debuguear |  | Uso de BDD | Herramienta de nicho |
