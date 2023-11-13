@@ -11,8 +11,8 @@ Escenarios de prueba
 | ayuda gente, pueden colocar el meet? se me fue la luz y no tengo acceso al otro pc | [@?](https://github.com/?) | ? | ? |
 |<h5>Inicio de sesión exitoso</h5>| [@?](https://github.com/?) | Login | Se ingresa al dashboard con credenciales validas |
 |<h5>Inicio de sesión fallido</h5>| [@?](https://github.com/?) | Login | Se realiza intento de ingreso al dashboard con credenciales invalidas. Se debe mostrar mensaje de error. |
-|<h5>Validación cambio de nombre</h5>| [@?](https://github.com/?) | Settings | Se ingresa a la herramienta y se realizar el cambio de nombre de la pagina, al volver al dashboard se debe visualizar el nuevo titulo |
-|<h5>Realizar invitación a participar</h5>| [@?](https://github.com/?) | ? | ? |
+|<h5>Validación cambio de nombre</h5>| [@?](https://github.com/?) | Settings | Se ingresa a la herramienta y se realiza el cambio de nombre de la pagina, al volver al dashboard se debe visualizar el nuevo titulo |
+|<h5>Realizar invitación a participar</h5>| [@?](https://github.com/?) | Settings | Se ingresa a la herramienta y se realiza la invitación, con la condición de que el correo no este registrado. Se debe visualizar un mensaje indicando que la invitación fue exitosa |
 | Crear Post | [Albéniz Martínez](https://github.com/amartinezre05) | Post | Creación de un post con título y contenido y publicación de forma inmediata. |
 | Eliminar Post | [Albéniz Martínez](https://github.com/amartinezre05) | Post | Eliminación de un post cuando ya no se requiera. |
 | Crear Post en draft | [Albéniz Martínez](https://github.com/amartinezre05) | Post | Creación de un post con título y contenido en estado draft. |
