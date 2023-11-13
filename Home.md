@@ -8,11 +8,11 @@ Escenarios de prueba
 | <h5>Edicion de tags #1</h5> | [@MaAvilaT](https://github.com/MaAvilaT) | Tags | Se ingresa por el login a dashboard, se ingresa a tags, se toma un tag ya creado y se navega a edición, se edita la descripción y se guardan los cambios, se navega a dashboard, se ingresa a tags y se   verifica que la descripción del tag estén esté modificada. |
 | <h5>Listado de tags #1</h5> | [@MaAvilaT](https://github.com/MaAvilaT) | Tags | Se ingresa por el login a dashboard, se ingresa a tags, se verifica que existan al menos 2 tags cuyas características son conocidas. |
 | <h5>Eliminacion de tags #1</h5> | [@MaAvilaT](https://github.com/MaAvilaT) | Tags | Se ingresa por el login a dashboard, se ingresa a tags, se navega a cada uno de los tags creados en el test y se procede a borrarlos, se comprueba que ya no existan |
-| ayuda gente, pueden colocar el meet? se me fue la luz y no tengo acceso al otro pc | [@?](https://github.com/?) | ? | ? |
-|<h5>Inicio de sesión exitoso</h5>| [@?](https://github.com/?) | Login | Se ingresa al dashboard con credenciales validas |
-|<h5>Inicio de sesión fallido</h5>| [@?](https://github.com/?) | Login | Se realiza intento de ingreso al dashboard con credenciales invalidas. Se debe mostrar mensaje de error. |
-|<h5>Validación cambio de nombre</h5>| [@?](https://github.com/?) | Settings | Se ingresa a la herramienta y se realiza el cambio de nombre de la pagina, al volver al dashboard se debe visualizar el nuevo titulo |
-|<h5>Realizar invitación a participar</h5>| [@?](https://github.com/?) | Settings | Se ingresa a la herramienta y se realiza la invitación, con la condición de que el correo no este registrado. Se debe visualizar un mensaje indicando que la invitación fue exitosa |
+| Activar opción de privacidad | [@deslavar95](https://github.com/?) | Settings | Al activar la opción de privacidad, se debe ingresar una clave. Al guardar se mostrara un mensaje indicando que el proceso fue exitoso. |
+|<h5>Inicio de sesión exitoso</h5>| [@deslavar95](https://github.com/?) | Login | Se ingresa al dashboard con credenciales validas |
+|<h5>Inicio de sesión fallido</h5>| [@deslavar95](https://github.com/?) | Login | Se realiza intento de ingreso al dashboard con credenciales invalidas. Se debe mostrar mensaje de error. |
+|<h5>Validación cambio de nombre</h5>| [@deslavar95](https://github.com/?) | Settings | Se ingresa a la herramienta y se realiza el cambio de nombre de la pagina, al volver al dashboard se debe visualizar el nuevo titulo |
+|<h5>Realizar invitación a participar</h5>| [@deslavar95](https://github.com/?) | Settings | Se ingresa a la herramienta y se realiza la invitación, con la condición de que el correo no este registrado. Se debe visualizar un mensaje indicando que la invitación fue exitosa |
 | Crear Post | [Albéniz Martínez](https://github.com/amartinezre05) | Post | Creación de un post con título y contenido y publicación de forma inmediata. |
 | Eliminar Post | [Albéniz Martínez](https://github.com/amartinezre05) | Post | Eliminación de un post cuando ya no se requiera. |
 | Crear Post en draft | [Albéniz Martínez](https://github.com/amartinezre05) | Post | Creación de un post con título y contenido en estado draft. |
