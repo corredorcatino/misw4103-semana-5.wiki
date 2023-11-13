@@ -29,3 +29,10 @@ Funcionalidades trabajadas:
 | Editar Page | [Giancarlo Corredor](https://github.com/corredorcatino) | Pages | Edición de la url de una page publicada. |
 | Listar Pages  | [Giancarlo Corredor](https://github.com/corredorcatino) | Pages | Listado de páginas creadas en el sitio. |
 | Eliminar Page | [Giancarlo Corredor](https://github.com/corredorcatino) | Pages | Eliminación de una Page cuando ya no se requiera. |
+
+Pros y Contras
+| Cypress Pro | Cypress Contra | Kraken Pro | Kraken Contra |
+|-----------|-------|----------------|----------------|
+| Documentacion extensa |  | | Pruebas con dispositivos mobiles | Falta de documentacion |
+| Facil de aprender |  | | Pruebas con ejecucion en paralelo | Alta curva de aprendizaje |
+| Facil de debuguear |  | | Uso de BDD | Herramienta de nicho |
