@@ -7,6 +7,8 @@
 * Posts
 
 ## Escenarios de prueba
+### Los 5 primeros escenarios de cada `Área Funcional` están implementados en Kraken y Cypress, otros escenarios son complementarios.
+
 | Escenario | Autor | Área Funcional | Descripción |
 |-----------|-------|----------------|----------------|
 | <h5>user creates a new tag</h5> | [@MaAvilaT](https://github.com/MaAvilaT) | Tags | Se ingresa por el login a dashboard, se ingresa a tags, se crea un nuevo tag y se regresa a tags verificando que el título y descripción del nuevo tag estén creados. |
