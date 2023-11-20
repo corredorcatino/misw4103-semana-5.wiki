@@ -7,6 +7,9 @@
 * Posts
 
 ## Escenarios de prueba VRT
+Se decide realizar las pruebas de regresión visual con las versiones de Ghost 5.0.0 vs 5.68.0
+En el README del proyecto se dejan indicaciones para levantar ambas versiones y correr las pruebas tanto con Kraken como con Cypress
+
 ### Los 10 escenarios que se tomaron para la regresión visual son:
 
 | Escenario | Autor | Área Funcional | Descripción |
