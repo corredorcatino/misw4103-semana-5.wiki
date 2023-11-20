@@ -28,6 +28,6 @@ En el README del proyecto se dejan indicaciones para levantar ambas versiones y 
 ## Pros y Contras
 | Resemble JS Pros | Resemble JS Contra | Backstop JS Pro | Backstop JS Contra |
 |-----------|-------|----------------|----------------|
-|Fácil de implementar |El documento html es muy simple | | |
-|Soporte multinavegador |No cuenta con mucha documentación | | |
-| compatible con varios lenguajes |Limitado a test visuales | | |
+|Fácil de implementar |El documento html es muy simple | Es una herramienta open source | No viene por defecto la opción de comparar 2 carpetas |
+|Soporte multinavegador |No cuenta con mucha documentación | Tiene una interfaz gráfica amigable | Solo es compatible para probar en Chrome |
+| compatible con varios lenguajes |Limitado a test visuales | | Limitado a test visuales |
