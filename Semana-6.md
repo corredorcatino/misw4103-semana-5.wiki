@@ -28,6 +28,6 @@ En el README del proyecto se dejan indicaciones para levantar ambas versiones y 
 ## Pros y Contras
 | Resemble JS Pros | Resemble JS Contra | Backstop JS Pro | Backstop JS Contra |
 |-----------|-------|----------------|----------------|
-| | | | |
-| | | | |
-| | | | |
+|Fácil de implementar |El documento html es muy simple | | |
+|Soporte multinavegador |No cuenta con mucha documentación | | |
+| compatible con varios lenguajes |Limitado a test visuales | | |
