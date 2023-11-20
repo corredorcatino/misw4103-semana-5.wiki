@@ -46,6 +46,6 @@
 ## Pros y Contras
 | Cypress Pro | Cypress Contra | Kraken Pro | Kraken Contra |
 |-----------|-------|----------------|----------------|
-| Documentación extensa |  | Pruebas con dispositivos móviles | Falta de documentación |
-| Fácil de aprender |  | Pruebas con ejecución en paralelo | Alta curva de aprendizaje |
+| Documentación extensa | Compatibilidad con navegadores; cypress no es compatible con todos los navegadores, aunque los más utilizados, como Chrome y Firefox, sí son compatibles. | Pruebas con dispositivos móviles | Falta de documentación |
+| Fácil de aprender | Cypress solo admite JavaScript, lo que puede ser una desventaja para aquellos que prefieren trabajar con otros lenguajes de programación. | Pruebas con ejecución en paralelo | Alta curva de aprendizaje |
 | Fácil de debuguear |  | Uso de BDD | Herramienta de nicho |
